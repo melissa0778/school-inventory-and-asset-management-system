@@ -1,12 +1,12 @@
-# School Inventory and Asset Management System
+# School Inventory and Asset Management System both website and mobile application 
 
 **Repository name:** `school-inventory-and-asset-management-system`
 
 ## Description
 
 A school inventory and asset management system for recording and tracking
-school assets and consumable stock. It includes a PHP web interface and an Expo
-mobile app that use a shared PHP API and MySQL database.
+school assets and consumable stock. It includes a** PHP web interface and an Expo
+mobile app that use a shared PHP API and MySQL database.**
 
 ## Overview
 
