@@ -1,0 +1,21 @@
+# Dependencies and generated app output
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+
+# Local environment settings
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime logs and local-only instructions
+**/*.log
+**/AGENTS.md
+
+# Database export containing local records
+/school_inventory_db (1).sql
+
+# Operating-system files
+.DS_Store
+Thumbs.db
